@@ -242,6 +242,9 @@ a{
     cursor: pointer;
 
 }
+.name{
+    color: aqua;
+}
 /*
 .progress-bar::-webkit-slider-runnable-track{
     background-color: white;
